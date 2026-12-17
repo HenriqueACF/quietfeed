@@ -2,27 +2,50 @@
 <resources>
     <string name="app_name">QuietFeed</string>
 
+    <string name="master_title">Bloqueio</string>
+    <string name="section_blocking">O que bloquear</string>
+    <string name="section_status">Status</string>
+    <string name="section_more">Mais</string>
+
+    <string name="label_accessibility">Acessibilidade</string>
+    <string name="label_battery">Bateria</string>
+    <string name="status_on">Ativado</string>
+    <string name="status_off">Desativado</string>
+    <string name="status_done">Feito</string>
+    <string name="status_pending">Pendente</string>
+
     <string name="blocking_enabled">Bloqueio ativo</string>
     <string name="block_youtube">Bloquear YouTube Shorts</string>
     <string name="block_instagram">Bloquear Instagram Reels</string>
     <string name="view_log">Ver log de bloqueios</string>
+    <string name="main_stats">Estatísticas</string>
+    <string name="main_schedule">Bloqueio por horário</string>
 
-    <string name="service_on">Serviço de acessibilidade: ativado</string>
-    <string name="service_off">Serviço de acessibilidade: desativado</string>
     <string name="open_accessibility">Abrir acessibilidade</string>
-    <string name="battery_ok">Otimização de bateria: desativada</string>
-    <string name="battery_bad">Otimização de bateria: ativa</string>
     <string name="disable_battery">Desativar otimização de bateria</string>
 
-    <string name="onboarding_title">Configuração inicial</string>
-    <string name="onboarding_step1">1. Ative o serviço QuietFeed em Acessibilidade</string>
-    <string name="onboarding_step2">2. Desative a otimização de bateria para o app não ser encerrado</string>
+    <string name="onboarding_welcome">Bem-vindo ao QuietFeed</string>
+    <string name="onboarding_subtitle">Dois passos e os Shorts e Reels param de prender você.</string>
+    <string name="onboarding_step1">Ative o serviço QuietFeed em Acessibilidade</string>
+    <string name="onboarding_step2">Desative a otimização de bateria para o app não ser encerrado</string>
     <string name="finish">Concluir</string>
 
     <string name="log_title">Últimos bloqueios</string>
-    <string name="log_empty">Nenhum bloqueio registrado.</string>
+    <string name="log_empty">Nenhum bloqueio registrado ainda. Saia do app e abra um Short ou Reel para ver o registro aqui.</string>
     <string name="back">Voltar</string>
 
-    <string name="status_done">Feito</string>
-    <string name="status_pending">Pendente</string>
+    <string name="stats_title">Estatísticas</string>
+    <string name="stats_youtube">YouTube Shorts</string>
+    <string name="stats_instagram">Instagram Reels</string>
+    <string name="stats_total">no total</string>
+    <string name="stats_today">Hoje: %1$d</string>
+    <string name="stats_empty">Nenhum bloqueio registrado ainda. Saia do app e abra um Short ou Reel para começar a contar.</string>
+
+    <string name="schedule_title">Bloqueio por horário</string>
+    <string name="schedule_enabled">Ativar bloqueio por horário</string>
+    <string name="schedule_start">Início</string>
+    <string name="schedule_end">Fim</string>
+    <string name="schedule_hint">Fora do intervalo o bloqueio fica pausado. Início igual ao fim mantém ativo o dia todo.</string>
+    <string name="hour_minus">−1h</string>
+    <string name="hour_plus">+1h</string>
 </resources>

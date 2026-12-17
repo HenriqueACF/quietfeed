@@ -5,15 +5,19 @@ import android.view.accessibility.AccessibilityEvent
 import com.henriqueacf.quietfeed.data.BlockLog
 import com.henriqueacf.quietfeed.data.Prefs
 import com.henriqueacf.quietfeed.data.PrefsRepository
+import com.henriqueacf.quietfeed.data.Schedule
+import com.henriqueacf.quietfeed.data.StatsRepository
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.cancel
 import kotlinx.coroutines.launch
+import java.time.LocalTime
 
 class BlockingService : AccessibilityService() {
     private val cooldown = CooldownManager(COOLDOWN_MS)
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
+    private val stats by lazy { StatsRepository(this) }
 
     @Volatile
     private var prefs = Prefs()
@@ -29,6 +33,10 @@ class BlockingService : AccessibilityService() {
 
         val p = prefs
         if (!p.enabled || !cooldown.ready()) return
+        if (p.scheduleEnabled) {
+            val now = LocalTime.now()
+            if (!Schedule.isActive(now.hour * 60 + now.minute, p.scheduleStartMinutes, p.scheduleEndMinutes)) return
+        }
 
         val root = rootInActiveWindow ?: return
         if (root.packageName?.toString() != pkg) return
@@ -41,7 +49,9 @@ class BlockingService : AccessibilityService() {
 
         if (blocked) {
             cooldown.mark()
-            BlockLog.record(pkg, System.currentTimeMillis())
+            val ts = System.currentTimeMillis()
+            BlockLog.record(pkg, ts)
+            scope.launch { stats.recordBlock(pkg, ts) }
             performGlobalAction(GLOBAL_ACTION_BACK)
         }
     }

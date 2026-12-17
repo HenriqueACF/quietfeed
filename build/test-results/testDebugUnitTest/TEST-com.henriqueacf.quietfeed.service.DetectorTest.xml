@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.henriqueacf.quietfeed.service.DetectorTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-17T21:44:16.063Z" hostname="pop-os" time="0.016">
+  <properties/>
+  <testcase name="view ids de reels batem" classname="com.henriqueacf.quietfeed.service.DetectorTest" time="0.01"/>
+  <testcase name="arvore vazia nao bate" classname="com.henriqueacf.quietfeed.service.DetectorTest" time="0.0"/>
+  <testcase name="view ids de shorts batem" classname="com.henriqueacf.quietfeed.service.DetectorTest" time="0.004"/>
+  <testcase name="no fora da tela ou pequeno nao cobre" classname="com.henriqueacf.quietfeed.service.DetectorTest" time="0.001"/>
+  <testcase name="no da tela cheia cobre a tela" classname="com.henriqueacf.quietfeed.service.DetectorTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
