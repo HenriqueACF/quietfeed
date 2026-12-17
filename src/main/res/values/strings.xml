@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QuietFeed</string>
+
+    <string name="blocking_enabled">Bloqueio ativo</string>
+    <string name="block_youtube">Bloquear YouTube Shorts</string>
+    <string name="block_instagram">Bloquear Instagram Reels</string>
+    <string name="view_log">Ver log de bloqueios</string>
+
+    <string name="service_on">Serviço de acessibilidade: ativado</string>
+    <string name="service_off">Serviço de acessibilidade: desativado</string>
+    <string name="open_accessibility">Abrir acessibilidade</string>
+    <string name="battery_ok">Otimização de bateria: desativada</string>
+    <string name="battery_bad">Otimização de bateria: ativa</string>
+    <string name="disable_battery">Desativar otimização de bateria</string>
+
+    <string name="onboarding_title">Configuração inicial</string>
+    <string name="onboarding_step1">1. Ative o serviço QuietFeed em Acessibilidade</string>
+    <string name="onboarding_step2">2. Desative a otimização de bateria para o app não ser encerrado</string>
+    <string name="finish">Concluir</string>
+
+    <string name="log_title">Últimos bloqueios</string>
+    <string name="log_empty">Nenhum bloqueio registrado.</string>
+    <string name="back">Voltar</string>
+
+    <string name="status_done">Feito</string>
+    <string name="status_pending">Pendente</string>
+</resources>
