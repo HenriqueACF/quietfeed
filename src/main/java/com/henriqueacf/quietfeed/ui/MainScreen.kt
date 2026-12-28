@@ -45,6 +45,7 @@ fun MainScreen(
     onOpenLog: () -> Unit,
     onOpenStats: () -> Unit,
     onOpenSchedule: () -> Unit,
+    onOpenLimit: () -> Unit,
 ) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
@@ -104,6 +105,8 @@ fun MainScreen(
         SectionLabel(stringResource(R.string.section_more))
         AppCard {
             NavRow(stringResource(R.string.main_schedule), onOpenSchedule)
+            HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+            NavRow(stringResource(R.string.main_limit), onOpenLimit)
             HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
             NavRow(stringResource(R.string.main_stats), onOpenStats)
             HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)

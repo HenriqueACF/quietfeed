@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.henriqueacf.quietfeed.data.StatsRepositoryTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-28T17:12:09.741Z" hostname="pop-os" time="0.054">
+  <properties/>
+  <testcase name="days roundtrip" classname="com.henriqueacf.quietfeed.data.StatsRepositoryTest" time="0.045"/>
+  <testcase name="decode ignores malformed entries" classname="com.henriqueacf.quietfeed.data.StatsRepositoryTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

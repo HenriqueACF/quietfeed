@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.henriqueacf.quietfeed.util.AccessibilityUtilsTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-28T17:12:09.827Z" hostname="pop-os" time="0.004">
+  <properties/>
+  <testcase name="adiciona em lista vazia ou nula" classname="com.henriqueacf.quietfeed.util.AccessibilityUtilsTest" time="0.001"/>
+  <testcase name="remove mantendo outros servicos" classname="com.henriqueacf.quietfeed.util.AccessibilityUtilsTest" time="0.001"/>
+  <testcase name="remover o ultimo retorna vazio" classname="com.henriqueacf.quietfeed.util.AccessibilityUtilsTest" time="0.0"/>
+  <testcase name="adiciona preservando outros servicos" classname="com.henriqueacf.quietfeed.util.AccessibilityUtilsTest" time="0.001"/>
+  <testcase name="adicionar duplicado nao altera" classname="com.henriqueacf.quietfeed.util.AccessibilityUtilsTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

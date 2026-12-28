@@ -55,6 +55,7 @@ drawable ic_call_answer_video_low
 drawable ic_call_decline
 drawable ic_call_decline_low
 drawable ic_launcher_foreground
+drawable ic_tile
 drawable notification_action_background
 drawable notification_bg
 drawable notification_bg_low
@@ -195,6 +196,15 @@ string in_progress
 string indeterminate
 string label_accessibility
 string label_battery
+string label_usage_access
+string limit_enabled
+string limit_grant_permission
+string limit_hint
+string limit_minus
+string limit_minutes_label
+string limit_minutes_value
+string limit_plus
+string limit_title
 string log_empty
 string log_title
 string m3c_bottom_sheet_collapse_description
@@ -254,6 +264,7 @@ string m3c_time_picker_period_toggle_description
 string m3c_time_picker_pm
 string m3c_tooltip_long_press_label
 string m3c_tooltip_pane_description
+string main_limit
 string main_schedule
 string main_stats
 string master_title
@@ -292,6 +303,7 @@ string status_pending
 string switch_role
 string tab
 string template_percent
+string tile_label
 string tooltip_description
 string tooltip_label
 string view_log

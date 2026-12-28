@@ -12,8 +12,18 @@
     <string name="hour_plus">+1h</string>
     <string name="label_accessibility">Acessibilidade</string>
     <string name="label_battery">Bateria</string>
+    <string name="label_usage_access">Acesso ao uso</string>
+    <string name="limit_enabled">Ativar limite diário do Instagram</string>
+    <string name="limit_grant_permission">Abrir Acesso ao uso</string>
+    <string name="limit_hint">Ao atingir o tempo, o Instagram é fechado. O limite zera à meia-noite.</string>
+    <string name="limit_minus">−15 min</string>
+    <string name="limit_minutes_label">Tempo por dia</string>
+    <string name="limit_minutes_value">%1$d min</string>
+    <string name="limit_plus">+15 min</string>
+    <string name="limit_title">Limite diário</string>
     <string name="log_empty">Nenhum bloqueio registrado ainda. Saia do app e abra um Short ou Reel para ver o registro aqui.</string>
     <string name="log_title">Últimos bloqueios</string>
+    <string name="main_limit">Limite diário</string>
     <string name="main_schedule">Bloqueio por horário</string>
     <string name="main_stats">Estatísticas</string>
     <string name="master_title">Bloqueio</string>
@@ -40,6 +50,7 @@
     <string name="status_off">Desativado</string>
     <string name="status_on">Ativado</string>
     <string name="status_pending">Pendente</string>
+    <string name="tile_label">QuietFeed</string>
     <string name="view_log">Ver log de bloqueios</string>
     <style name="Theme.QuietFeed" parent="android:Theme.Material.Light.NoActionBar"/>
 </resources>

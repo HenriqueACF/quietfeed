@@ -14,6 +14,7 @@ import androidx.lifecycle.lifecycleScope
 import com.henriqueacf.quietfeed.data.Prefs
 import com.henriqueacf.quietfeed.data.PrefsRepository
 import com.henriqueacf.quietfeed.data.StatsRepository
+import com.henriqueacf.quietfeed.ui.LimitScreen
 import com.henriqueacf.quietfeed.ui.LogScreen
 import com.henriqueacf.quietfeed.ui.MainScreen
 import com.henriqueacf.quietfeed.ui.OnboardingScreen
@@ -34,7 +35,7 @@ class MainActivity : ComponentActivity() {
         }
     }
 
-    private enum class Screen { Main, Log, Stats, Schedule }
+    private enum class Screen { Main, Log, Stats, Schedule, Limit }
 
     @Composable
     private fun App(repo: PrefsRepository) {
@@ -51,6 +52,7 @@ class MainActivity : ComponentActivity() {
             screen == Screen.Log -> LogScreen(onBack = { screen = Screen.Main })
             screen == Screen.Stats -> StatsScreen(statsRepo, onBack = { screen = Screen.Main })
             screen == Screen.Schedule -> ScheduleScreen(p, repo, onBack = { screen = Screen.Main })
+            screen == Screen.Limit -> LimitScreen(p, repo, onBack = { screen = Screen.Main })
 
             else -> MainScreen(
                 prefs = p,
@@ -58,6 +60,7 @@ class MainActivity : ComponentActivity() {
                 onOpenLog = { screen = Screen.Log },
                 onOpenStats = { screen = Screen.Stats },
                 onOpenSchedule = { screen = Screen.Schedule },
+                onOpenLimit = { screen = Screen.Limit },
             )
         }
     }

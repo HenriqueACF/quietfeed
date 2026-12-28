@@ -18,6 +18,8 @@ data class Prefs(
     val scheduleEnabled: Boolean = false,
     val scheduleStartMinutes: Int = 22 * 60,
     val scheduleEndMinutes: Int = 6 * 60,
+    val dailyLimitEnabled: Boolean = false,
+    val instagramLimitMinutes: Int = 30,
 )
 
 class PrefsRepository(context: Context) {
@@ -32,6 +34,8 @@ class PrefsRepository(context: Context) {
             scheduleEnabled = p[SCHEDULE_ENABLED] ?: false,
             scheduleStartMinutes = p[SCHEDULE_START] ?: 22 * 60,
             scheduleEndMinutes = p[SCHEDULE_END] ?: 6 * 60,
+            dailyLimitEnabled = p[DAILY_LIMIT_ENABLED] ?: false,
+            instagramLimitMinutes = p[INSTAGRAM_LIMIT_MINUTES] ?: 30,
         )
     }
 
@@ -42,6 +46,8 @@ class PrefsRepository(context: Context) {
     suspend fun setScheduleEnabled(v: Boolean) = ds.edit { it[SCHEDULE_ENABLED] = v }
     suspend fun setScheduleStart(v: Int) = ds.edit { it[SCHEDULE_START] = v.mod(1440) }
     suspend fun setScheduleEnd(v: Int) = ds.edit { it[SCHEDULE_END] = v.mod(1440) }
+    suspend fun setDailyLimitEnabled(v: Boolean) = ds.edit { it[DAILY_LIMIT_ENABLED] = v }
+    suspend fun setInstagramLimitMinutes(v: Int) = ds.edit { it[INSTAGRAM_LIMIT_MINUTES] = v.coerceIn(5, 600) }
 
     companion object {
         private val ENABLED = booleanPreferencesKey("enabled")
@@ -51,5 +57,7 @@ class PrefsRepository(context: Context) {
         private val SCHEDULE_ENABLED = booleanPreferencesKey("schedule_enabled")
         private val SCHEDULE_START = intPreferencesKey("schedule_start")
         private val SCHEDULE_END = intPreferencesKey("schedule_end")
+        private val DAILY_LIMIT_ENABLED = booleanPreferencesKey("daily_limit_enabled")
+        private val INSTAGRAM_LIMIT_MINUTES = intPreferencesKey("instagram_limit_minutes")
     }
 }

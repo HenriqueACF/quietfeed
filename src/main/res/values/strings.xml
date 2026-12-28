@@ -48,4 +48,17 @@
     <string name="schedule_hint">Fora do intervalo o bloqueio fica pausado. Início igual ao fim mantém ativo o dia todo.</string>
     <string name="hour_minus">−1h</string>
     <string name="hour_plus">+1h</string>
+
+    <string name="tile_label">QuietFeed</string>
+
+    <string name="main_limit">Limite diário</string>
+    <string name="limit_title">Limite diário</string>
+    <string name="limit_enabled">Ativar limite diário do Instagram</string>
+    <string name="limit_minutes_label">Tempo por dia</string>
+    <string name="limit_minutes_value">%1$d min</string>
+    <string name="limit_minus">−15 min</string>
+    <string name="limit_plus">+15 min</string>
+    <string name="limit_hint">Ao atingir o tempo, o Instagram é fechado. O limite zera à meia-noite.</string>
+    <string name="label_usage_access">Acesso ao uso</string>
+    <string name="limit_grant_permission">Abrir Acesso ao uso</string>
 </resources>
